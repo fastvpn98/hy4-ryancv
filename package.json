@@ -1,0 +1,14 @@
+{
+  "name": "hy4-ryancv",
+  "version": "1.0.0",
+  "description": "RyanCV 4.1 100% rebuild",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev --local"
+  },
+  "devDependencies": {
+    "wrangler": "^3.60.0"
+  }
+}
