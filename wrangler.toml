@@ -1,8 +1,0 @@
-name = "hy4-ryancv"
-main = "worker.js"
-compatibility_date = "2026-12-04"
-workers_dev = true
-
-[assets]
-directory = "./public"
-binding = "ASSETS"
